@@ -1,15 +1,114 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="/Style/style.css">
-    <H1 class="Nombre">DIEGO MORENO</H1>
-    <h2>Desarrollador Fullstack java</h2>
-
+    <title>Diego Moreno | Desarrollador Fullstack Java</title>
+    <link rel="stylesheet" href="./Style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
 </head>
 <body>
-<script src="./src/script.js"></script>
+    <header class="topbar">
+        <a href="#inicio" class="brand">
+            <img src="./Style/Assets/Assets/img/Foto1.jpg" alt="Foto Perfil de Diego Moreno" class="fotoperfil">
+            <div class="brand-text">
+                <span class="Nombre">Diego Moreno</span>
+                <span class="Cargo">Desarrollador Fullstack Java</span>
+            </div>
+        </a>
+
+        <nav class="nav-numerada" aria-label="Navegación principal">
+            <a href="#inicio"><span>01</span> inicio</a>
+            <a href="#proyectos"><span>02</span> proyectos</a>
+            <a href="#detalles"><span>03</span> sobre mí</a>
+            <a href="#contacto"><span>04</span> contacto</a>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        <!-- Hero / Portada -->
+        <section class="hero contenedor1">
+            <p class="eyebrow">HOLA, SOY DIEGO MORENO</p>
+            <h1 class="hero-title">Construyo aplicaciones web full-stack y soluciones con enfoque de ingeniería.</h1>
+            <p class="hero-summary">
+                Desarrollador Junior Fullstack formado en Generation (Java, Spring Boot, MySQL, JavaScript, Node.js, HTML5 y CSS3) con base en Ingeniería Mecánica, mejora continua y análisis de procesos.
+            </p>
+            <div class="hero-actions">
+                <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+                <a href="https://github.com/Diego1-1" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub @Diego1-1</a>
+            </div>
+        </section>
+
+        <!-- 02 Proyectos destacados -->
+        <section id="proyectos" class="section-block">
+            <div class="section-header">
+                <span class="section-num">02</span>
+                <h2>Proyectos del Bootcamp</h2>
+            </div>
+
+            <div class="grid-proyectos" id="proyectos-grid">
+                <!-- Renderizado dinámicamente desde ./src/script.js -->
+            </div>
+        </section>
+
+        <!-- 03 Listado / Detalles estilo editorial -->
+        <section id="detalles" class="section-block">
+            <div class="section-header">
+                <span class="section-num">03</span>
+                <h2>Arquitectura, Pruebas y Metodología</h2>
+            </div>
+
+            <ul class="lista-editorial">
+                <li>
+                    <div class="item-meta">
+                        <span class="item-date">2026 · INTEGRACIÓN FULL-STACK</span>
+                        <span class="item-tag">MySQL · Java · Spring Boot · JavaScript</span>
+                    </div>
+                    <h3>Backend e integración en Raíces del Valle</h3>
+                    <p>Arquitectura con entidades (<code>Producto</code>, <code>Pedido</code>, <code>DetallePedido</code>, <code>Usuario</code>), DTOs de solicitud y respuesta, controladores REST, repositorios y servicios conectados a MySQL con validación de stock y descuento automático al comprar, integrados con el flujo web en JavaScript.</p>
+                </li>
+                <li>
+                    <div class="item-meta">
+                        <span class="item-date">2026 · HACKATÓN 1</span>
+                        <span class="item-tag">HTML5 · CSS3 · JS ES6+ · Bootstrap 5</span>
+                    </div>
+                    <h3>Arquitectura modular y resiliencia en TrendyShop</h3>
+                    <p>Separación en Vista (<code>ui.js</code>), Modelo (<code>productos.js</code>, <code>carrito.js</code>), Controladores (<code>app.js</code>, <code>pages/*.js</code>) y Servicios (<code>productService.js</code>, <code>cartService.js</code>), con formato <code>es-CO</code>, respaldo local si falla la API y manejo seguro de <code>localStorage</code> corrupto.</p>
+                </li>
+                <li>
+                    <div class="item-meta">
+                        <span class="item-date">2026 · HACKATÓN 2 Y PLANIFICADOR</span>
+                        <span class="item-tag">Java Swing · Gradle · JavaScript · Node.js</span>
+                    </div>
+                    <h3>MVC en Agenda Telefónica y frontend del Planificador de Tareas</h3>
+                    <p>Desacoplamiento Modelo-Vista-Controlador en <strong>Agenda Telefónica MVC</strong> con Gradle Wrapper y validaciones, junto con la estructura frontend y pruebas unitarias con <code>assert</code> en Node.js para el módulo de agenda en <strong>Planificador de Tareas</strong>.</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 04 Contacto -->
+        <section id="contacto" class="section-block contacto-box">
+            <div class="section-header">
+                <span class="section-num">04</span>
+                <h2>Contacto</h2>
+            </div>
+            <p class="contacto-texto">
+                Disponible para roles de Desarrollador Junior Fullstack / Backend Java y posiciones híbridas de análisis de procesos y datos en Bogotá.
+            </p>
+            <div class="contacto-links">
+                <a href="https://github.com/Diego1-1" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:aljandroaldana@gmail.com">aljandroaldana@gmail.com</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Diego Moreno · Portafolio Bootcamp Fullstack Java</p>
+        <p>Bogotá D.C., Colombia</p>
+    </footer>
+
+    <script src="./src/script.js"></script>
 </body>
 </html>
